@@ -1,7 +1,8 @@
 export const environment = {
     production: false,
-    
-    apiUrl: 'https://khaled131122-001-site1.ftempurl.com', // Local API
-    FilesURL: 'https://khaled131122-001-site1.ftempurl.com/files/' // Local API
-    
+
+    apiUrl: 'https://radwa-mintacompany.runasp.net', // Local API
+
+    FilesURL: 'https://radwa-mintacompany.runasp.net/files/' // Local API
+
 };
